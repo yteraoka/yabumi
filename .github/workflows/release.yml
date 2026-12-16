@@ -52,6 +52,8 @@ jobs:
           repositories: |
             yabumi
             homebrew-cask
+          # Release の作成・アセットのアップロードと Tap リポジトリへの push に必要
+          permission-contents: write
 
       - name: Run GoReleaser release (Tag Push)
         if: startsWith(github.ref, 'refs/tags/')
