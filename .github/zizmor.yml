@@ -1,0 +1,7 @@
+rules:
+  unpinned-uses:
+    config:
+      # actions の SHA ピンは .github/workflows/actions.lock (GitHub Actions workflow lockfile) で行うため、
+      # workflow ファイル側ではタグ参照を許可する
+      policies:
+        "*": ref-pin
