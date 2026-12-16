@@ -26,7 +26,7 @@ jobs:
           # タグ・Release の作成、リリース PR の作成・更新、ラベル付与に必要
           permission-contents: write
           permission-pull-requests: write
-          permission-issues: write
+          permission-issues: read
 
       - name: Checkout
         uses: actions/checkout@v7.0.1
