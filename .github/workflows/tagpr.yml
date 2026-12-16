@@ -23,6 +23,10 @@ jobs:
           owner: ${{ github.repository_owner }}
           repositories: |
             yabumi
+          # タグ・Release の作成、リリース PR の作成・更新、ラベル付与に必要
+          permission-contents: write
+          permission-pull-requests: write
+          permission-issues: write
 
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
