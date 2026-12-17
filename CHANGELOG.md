@@ -1,5 +1,17 @@
 # Changelog
 
+## [v0.6.3](https://github.com/yteraoka/yabumi/compare/v0.6.2...v0.6.3) - 2026-12-16
+
+- Update actions/setup-go action to v7.1.0 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/132
+- Update actions/create-github-app-token action to v3.4.0 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/134
+- Update zizmorcore/zizmor-action action to v0.9.1 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/135
+- Update zizmorcore/zizmor-action action to v0.9.2 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/136
+- Update go toolchain directive to v1.27.5 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/137
+- Update dependency go to v1.27.5 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/138
+- GitHub App トークンの権限を必要なものに限定 by @yteraoka in https://github.com/yteraoka/yabumi/pull/140
+- GitHub Actions の workflow lockfile を有効化 by @yteraoka in https://github.com/yteraoka/yabumi/pull/139
+- tarpr 向けの token 取得の permission-issues を read に変更 by @yteraoka in https://github.com/yteraoka/yabumi/pull/141
+
 ## [v0.6.2](https://github.com/yteraoka/yabumi/compare/v0.6.1...v0.6.2) - 2026-11-17
 
 - Update Songmu/tagpr action to v1.21.4 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/125
