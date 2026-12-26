@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.6.4](https://github.com/yteraoka/yabumi/compare/v0.6.3...v0.6.4) - 2026-12-26
+
+- Update Songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/142
+- Update actions/create-github-app-token action to v3.5.0 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/143
+
 ## [v0.6.3](https://github.com/yteraoka/yabumi/compare/v0.6.2...v0.6.3) - 2026-12-16
 
 - Update actions/setup-go action to v7.1.0 by @renovate[bot] in https://github.com/yteraoka/yabumi/pull/132
