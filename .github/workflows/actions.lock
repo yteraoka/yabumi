@@ -15,7 +15,7 @@ workflows:
     '.github/workflows/tagpr.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
-        - 'songmu/tagpr@v1.22.0'
+        - 'songmu/tagpr@v1.22.1'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -53,9 +53,9 @@ dependencies:
         commit: 'sha1-a4f02ab5355a589de60d917a659ce617ed19b3de'
         owner_id: 24697112
         repo_id: 209873006
-    'songmu/tagpr@v1.22.0':
-        ref: 'v1.22.0'
-        commit: 'sha1-047aec4b6c0ce166f52958b5a97f5a3d927fd65b'
+    'songmu/tagpr@v1.22.1':
+        ref: 'v1.22.1'
+        commit: 'sha1-73186501bab29a71f1a712b7b2268ee84ba29ed4'
         owner_id: 177122
         repo_id: 524603982
     'zizmorcore/zizmor-action@v0.9.2':
